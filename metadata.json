@@ -1,0 +1,6 @@
+{
+  "name": "Arabic Study Independence Proposal",
+  "description": "A highly persuasive, interactive presentation designed to convince my mom to allow me to control my own Arabic study method and schedule through logical, mature, and respectful reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
